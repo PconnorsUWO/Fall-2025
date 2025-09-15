@@ -1,0 +1,79 @@
+DEF: an open disc centered at xo c R wit radius r > 0 :
+
+    D (zo, r) ;= {z c D | |z - zo| }
+
+
+circle centered at zo w/r r > 0 : 
+
+    C (zo, r) ;= {z c D | |zo - z| = r}
+
+Closed disc :
+ 
+    D (zo ; r) ;= {z c D | z - zo | <= r}
+
+Ammulus centered at zo c D, with radii  r < R : 
+
+    A(zo ; r) ;= { z c D | r < | z - zo | < R}
+
+DEF: A set S c C is open, when Vzo c S ero > 0 st. D(zo,ro) C S
+
+A point zo c D is an interior point of a set. S(eo) when ero > 0 st. D(zo;ro) C S
+
+Rewrite the interior of a set S is den. Int(S) ;= {z c D | z is an interior p of S }
+
+Prop. 1 if ( {Ui}a are open, then Uui is an open set)
+      2 if U,V are open, then  U n V is open.
+      3 the empty set and complex numbers are open.
+
+Prop. For any zo c C, for any ro > 0, the set D(zo; ro) is open.
+
+
+Pf . Fix zo c C, ro> 0. Pick z1  D(zo; ro) W.t.s ed>0 st. D(z1;d) c D(zo; ro)
+
+By def u, |z1-zo| < ro. Define delta ;= ro - |z1 - zo| Then delta > 0
+
+claim: D(z1 ; d) c D (zo ; vo). Pick any z c D(z1;d). Then, |z-z1| < d
+
+Then, |z - zo| = |(z-z1) + (z1-zo)| <= |z-z1| + |z1- zo| < d + |z1 - zo| = |z1 - zo| + |z1 + zo| + ro = ro 
+
+Ex. Vzo c D Vr>0, D(zo;r) is not an open set
+
+prac. prove above finding z'
+
+def. A set F c D is closed, when C \ F is open
+
+A point zo c D is a boundary point of a set S c D when Vr > 0, D (zo,r) n S /= empty set ^ D (zo;r) n (D\S) /= empty set
+
+the boundary of a set S C D is qS ;= { z c D | z is a boundary of S}
+
+Props. For any zo C D, ro > O, the disc -D(zo,ro) is a closed set
+
+Pf.
+
+Fix zo c C, ro > 0. Pick any z1 c D \ -D(zo;r). Then |z1 - zo| r > ro.
+
+def. d ;= |z1 - z0| - ro
+
+claim: D(z1 ; d) c D \ -D(zo;ro)
+
+Pick zcD(z1;d) Then, |z - z1| < d
+
+W.t.s : |z-zo| > ro
+
+|z-zo| = |(z1 - zo) - (z1-z)| > ||z1-zo| - |z1-z|| > |z1 - zo| - |z1-z| > |z1 - zo| - d = |z1 - zo| - (|z1 - zo| - ro) = ro
+
+qed
+
+Prop.
+
+Let S c D be a set.
+
+1 S is open (=) S n qS = empty
+
+2 S is a closed set (=) S c qS
+
+Complex infinity: inf -c D
+
+def. Riemann Sphere ^D ;= D U {inf}
+
+p : S^2 {N} -> C, p(P) = p(())

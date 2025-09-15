@@ -1,0 +1,252 @@
+If d|a and d|b hen  d|(ax+by), 
+
+Vx,y c Z. IN particular, gcd(a,b) | (ax+by) 
+
+Theorem 1.13 Let a,b c Z - {0}
+
+Suppose b = aq+r, for some q,r c z
+Then gcd (b,a) = gcd(a,r)
+
+Proof
+
+d|a and d|r = aq + r 
+=> d|a and r = b - aq
+
+In partular, gcd(b,a) | gcd(a,r)
+
+conversely, d|a and d|r 
+=> d|a and d|b, b = aq + r
+
+In aprtcular, gcd(d,r) | gcd(b,a)
+Hence, gcd(b,a) = gcd(a,r)
+
+Theorem 1.13 is why the euclidean algorithm works:
+
+the euclidean algorithm
+
+Suppose a,b c N
+
+To find d = gcd(b,a), do the following:
+
+The euclidean algorithm 
+
+1: 
+
+Divide by by a:
+
+b = aqo + ro, 0 <= ro < a
+
+Then (by th. 1.13), d = gcd(a,ro).  If ro = 0, then
+then d = gcd(a,0) = a, stop. If ro /= 0, go to 2.
+
+2:
+
+Divide a by ro:
+
+a = roq1 + r1, 0 <= r < ro
+
+Then d = gcd(a,ro) = gcd(ro,r1). If r1 = 0, then d = gcd(ro,0) = ro, stop.
+
+If r1 /= 0 go to 3.
+
+3:
+Divide ro by r1:
+
+ro = r1q2 + r2, 0 <= r2 < r1
+
+Repeated
+
+Why do we terminate? 
+
+The euclidean algorithm will terminate since
+
+0 <= rn < rn - 1 < rn - 2 < ..... < ro < a c N
+
+This "back substitution" works in general
+
+proving:
+
+The 1.17 ( Bezouts Identity )
+
+Let a,b c Z, not boR 0 .
+
+gcd(a,b) = ax + by for some 
+
+x,y c Z
+
+In fact, the following stronger result holds
+
+Th 1.19:
+
+gcd(a,b) is the smallest pos. divisor 
+
+of a and b 
+
+Proof
+
+Suppose
+
+ax + by > 0 is arbitrary
+
+Then gcd(a,b) | (ax + by)
+=> gcd(a,b) <= ax + by
+
+Cor 1.20:
+
+If gcd(a,b) = 1, if a and b are relatively prime, then Ex,y c Z s.t. ax + by = 1
+
+Th Let d = gcd(a,b). Then
+
+gcd(a/d, b/d) = 1 
+
+Proof: 
+
+Since d|a and d|b,
+
+a/d, b/d c Z
+
+Furthermore,
+
+By Bezout, Ex,y c Z s.t.
+
+d = ax + by.  Then, a/dx + b/dy = 1
+
+Hence, the 1 <= gcd(a/d, b/d) <= 1
+
+i.e gcd(a/d, b/d) = 1
+
+Remark:
+
+Suppose k|a and k|b. Then 
+
+k <= gcd(a,b) = ax + by Bezout. So, k | gcd(a,b)
+
+So, k | (ax + by) = gcd(a,b)
+
+Prime Factorization
+
+Def: An integer p > 1 is prime if the only positive divisors are 1 and p
+
+Otherwise, p is composite
+
+Note: 1 is not prime
+
+Ex:
+
+The Fundamental Theorem of Arithmetic
+
+every integer n > 1  is the product of primes.
+Furthermore, this product is unique
+
+Proof: 
+
+Existence 
+
+we use the principle of mathematical induction
+
+Note: PMI is equivalent to the well ordering principle?
+
+Let P(n) be the predicate "n in the product of primes"
+
+By the principle of mathematical induction ( strong form ), to prove P(n) is true,
+Vn => 2, it suffices to prove:
+
+Base case: 
+
+P(2) is true
+Clearly, P(2) is true since 2 = 2 is prime
+
+Inductive Step:
+
+If, for some n => 2, P(2), ... , P(n) are all true, then P(n + 1) is true, too.
+Now suppose n => 2 s.t.
+P(2), ... ,P(n) are all true.
+We need to deduce P(n +  1) is ture, too.
+
+Case 1:
+
+Suppose n + 1 is prime. Then its a product of primes
+
+Case 2: 
+
+Then, without loss of genarality, Ex,y c Z with 2 <= x,y < n + 1 s.t. n + 1 = xy
+But, by the inductive hypothesis, Eprimes p1, .. , pm and q1, ...., qn
+
+st. x= p1.....pm and y = q1....qn
+
+So, n + 1 = xy = ( p1....pm)(q1....qn), as required
+
+Th 1.27:
+
+Suppose we have a,b,c c Z. If c|ab
+and gcd(c,a) = 1, then c|b. 
+
+Proof:
+
+By Bezout, gcd(c,a) = 1
+=> Ex,y c Z s.t. cx + ay = 1
+Thus, c(xb) + y(ab) = b
+
+So, c|b since c|c and c|ab
+
+Euclides Lemma:
+Let p be a primes.t. p|ab. Then p|a or p|b.
+
+Base step: P(1) is clearly true
+Ind step: Suppose that P(m-2) is true
+Notice p1|a = p1..pm= q1..qn
+=> Eq1 st. p1|q1
+
+EuclideWolog   p1|q1. Hence, q1 = p1 since they are both prime
+
+Cancelling p1, the IH says p2....pm = q2....qn are the same
+
+ie m=n and, up to reordering pi = qi, V hence P(m) is true qed
+
+Ex:
+
+Prove there are infinitely many primes
+
+Proof:
+
+Suppose, to the contrary,
+
+p1 < ... < pn are the only primes
+
+Let r = 1 + (p1p2...pn)
+
+Then, by the Fundamental Theorem of Arithmetic,
+
+there exists a prime, pi, 1 <= i <= N
+s.t. pi | r = r - (p1p2....pn)
+
+Twin Prime Conjecture
+
+(3,5), (5,7), (11,13), (17,19), (29,31)
+
+Goldbach Conjecture
+
+Every even number n can be written as n = p + q, for some primes pq
+
+Def:
+
+p c E = 2Z = {....,-2,0,2,4,6,...}
+
+is prime if it cannot be written as a p = xy for x,y c E
+
+Example 
+
+10 is prime in E
+prime factorizations in E are not unique
+
+Inv 2:
+
+Equivalence Relations and Zn
+
+Def: 
+Let n c N and a c Z.
+Then [a]n = {x c Z : x == a (modn)}
+in the congruence class of a mod n
+
+Ex. [0]2 = E = 2Z
+

@@ -1,0 +1,59 @@
+def. let f be a function on an interval I c R.
+
+If F'(x) = f(x) for all x c I, then we say F is a primitive function of f on I
+
+The collection of all primitive functions of f on I is called the antiderivative or the
+indefinite integral of f
+
+Theorem.
+
+If  f is a primitive of f on I (I c R is an interval),
+then every primitive function of f on I is of the form F(x) + C, where C is a constant
+(^LS p271)
+
+Proof.
+
+Suppose F,G are primitive functions of f on I then F, G are differentiable on I, hence continuous on I, and F'(x) = G'(x) = f(x)
+on If
+
+Then H(x) = F(x) - G(x) is differentiable on I, continuous on I, and H'(x) = 0 on I.
+
+Let a < b be such that [a,b] c I. Then H is differentiable on [a,b].
+
+continuous on [a,b] then, by the mean value Theorem
+
+E c e(a,b) s.t. H'(c) = H(b) - H(a) / b - a
+
+Since H'(c) = 0, it follows that H(a) = H(b).
+
+We conclude: H(x) = constant on I.
+
+Definition of the Riemann integral
+
+Let a < b
+
+A partition of [a,b] is a subset X c {xo,x1, ... , xn} s.t. n > 1 and xo < x1 < ... < xn, xo = a xn = b
+
+Let f: [a,b] -> R be bounded. Denote mk = inf Mk = sup
+
+bounded on xk1 < x < xk, k = {1, ..., n} 
+
+Lower sum
+
+Lx (f) = { mk(xk - xk-1) }
+
+Upper sum
+
+Ux (f) = { Mk(xk - xk-1) }
+
+If X' is another partition s.t. X' c X1
+then we say X' is a refinement 
+
+Claims: In the notations above, Lx(f) < Lx'(f)
+
+
+Definition
+
+Let f: [a,b] -> R be a bounded function f is integrable on [a,b] sup Lx(f) = inf Ux(f)
+
+If so this number is called the definite intergral of f over [a,b] and we denote it by 

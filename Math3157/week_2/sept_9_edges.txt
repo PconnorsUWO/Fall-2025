@@ -1,0 +1,33 @@
+Def. 
+
+Given a combinatorial game.
+Choose a starting position and which player begins.
+Then the game (assuming finite) can be fully described by a game tree.
+Each non-leaf is labelled L or R 
+depending on which players moves and has downward edges according to the variable moves.
+The leaves are the terminal positions and labelled by their outcomes.
+W-L-D tree (win-lose-draw)
+
+Strategy for L (or R): 
+
+    choice of downwards edge for each vertex labelled L (or R)
+
+Winning strategy L (or R):
+
+    a strategy that guarantees the L (or R) wins
+
+Drawing strategy L (or R):
+
+    a strategy that guarantees L (or R) a non-loss
+
+"Working Backwards" Assigning the tpye +-, -+, draw
+
+    to each non leaf vertex, where
+
+    State These properties are mutually exclusive
+
+Thm (Zermele) Every W-L-D tree is of type +-, -+, draw (at the root)
+
+Pf. Induction on the depth(T) = max { length(p) | p path starting at v }
+
+n = 0, T is either +-, -+, draw`

@@ -1,0 +1,93 @@
+Lexical analysis
+break into machine readable values
+
+Parsing
+sequencing of the problem
+
+Optimization
+remove non necessary steps
+
+termination
+does the program terminate
+
+Interpretation
+figure out the application
+
+Language Recognition
+
+A language is a (possibly infinite) set of finite length strings over a finite alphabet
+
+def.
+
+Let s = string
+a language denotes sn c {s0, s1, .... , sn} where every so
+is a finite length string
+
+e is the empty string
+e c Sigma
+Sigma* { the set of all possible strings over an alphabet Sigma }
+
+Function Operations on Strings
+
+    Length = |so| length of so
+
+    #c(so) is the number of times that c occurs in so
+
+    Concatenation: st is the concatenation of sa, sb
+
+        Note that |xy| = |x| + |y|
+
+        e is the indetity for concatenation of strings.
+
+        IE Vx (xe = e, x = x)
+
+        Concatentation is associative.
+
+        IE V(s,t,w) ; ((st)w = s(tw))
+
+    Repitition: For each string w and each natural number i, the string w^i is:
+
+        Repeated concatenation of i times
+
+    Reverse:
+
+        denoted by so^R, self explanatory
+
+
+Reverse and Concatenation operations are distributive as such
+Thr. If w and x are strings then (wx)^R = x^R w^R
+
+Proof.
+
+    We proceed by induction on |x| where x is an arbitrary string
+    Assume THR. s.t. Vn > 0, distributivity holds
+    
+    then given xo, where |xo| = n + 1. Then x = ua for some
+    character a and |u| = n So:
+
+        (wx)^R = (w (ua))^R
+        makes sense
+
+Relations on Strings
+
+    Substrings, must be continguous
+
+        Every String is a substring of itself
+
+        e is a substring of every string
+
+    Prefix, s is a prefix of t iff: Ex c Sigma* (t = sx)
+    Proper Prefix, s is a prefix and s =/ t
+
+        e is a prefix of every string
+
+    A language is a set of strings over a finite alphabet Sigma
+
+        IE Let Sigma = {a,b}:
+            e,
+            {e},
+            {a,b},
+            {a,aa,aaa}
+
+EXAM QUESTION
+given an example languages describe in english what the language is1
